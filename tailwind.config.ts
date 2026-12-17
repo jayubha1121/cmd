@@ -18,9 +18,9 @@ const config: Config = {
         mint: "#D6F4DC",
       },
       fontFamily: {
-        heading: ["var(--font-nunito)", "Nunito", "Arial", "sans-serif"],
-        sans: ["var(--font-nunito)", "Nunito", "Arial", "sans-serif"],
-        mono: ["var(--font-nunito)", "Nunito", "Arial", "sans-serif"],
+        heading: ["var(--font-inter)", "Inter", "Arial", "sans-serif"],
+        sans: ["var(--font-inter)", "Inter", "Arial", "sans-serif"],
+        mono: ["var(--font-inter)", "Inter", "Arial", "sans-serif"],
       },
       maxWidth: {
         "site": "1440px",

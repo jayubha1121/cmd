@@ -81,7 +81,7 @@ export function ContactForm() {
     setStatus("sending");
     setServerError("");
     try {
-      const response = await fetch("/api/contact", {
+      const response = await fetch("/api/contact.php", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(values),
